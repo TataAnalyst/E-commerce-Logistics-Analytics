@@ -30,3 +30,9 @@ To make the analysis realistic and align the data with real Czech retail operati
 ## 📊 Business Questions & SQL Analytical Results
 
 Below are the 8 analytical business questions, PostgreSQL queries, and results. Click each section to expand the query and view the outcome.
+
+### 1. Identifying Most Loyal Customers (VIP Segment)
+**Business Question:** Find customers who have placed 3 or more orders.
+
+<details>
+<summary><b>👁️ View SQL Query & Result</b></summary>
