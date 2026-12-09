@@ -23,3 +23,8 @@ To make the analysis realistic and align the data with real Czech retail operati
 2. **Resolving the Many-to-Many Relationship (`order_items`):**
    * *Problem:* The raw dataset lacked a connection between orders and products, making it impossible to analyze which items were purchased in which order.
    * *Solution:* Created a junction table `order_items` with primary/foreign key constraints (`FOREIGN KEY`) linking `orders` and `products`, populating it with unit prices and quantities.
+3. **ER Diagram Setup:** Connected all tables in DBeaver and generated a relational schema.
+
+<p align="center">
+  <img src="images/er_diagram.png" alt="Database ER Diagram" width="85%">
+</p>
