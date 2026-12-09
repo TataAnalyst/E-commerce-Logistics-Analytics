@@ -36,3 +36,5 @@ Below are the 8 analytical business questions, PostgreSQL queries, and results. 
 
 <details>
 <summary><b>👁️ View SQL Query & Result</b></summary>
+#### Results Screenshot:
+![Loyal Customers](images/screenshots of intermidie_analytics/query_1.png)
