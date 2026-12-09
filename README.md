@@ -39,3 +39,6 @@ Below are the 8 analytical business questions, PostgreSQL queries, and results. 
   
 #### Results Screenshot:
 ![Loyal Customers](images/results/query_7.png)
+
+> **💡 Analytical Insight:**  
+> **Loyal Customer Core:**Identified repeat customers with $\ge 3$ orders. This segment forms the core target audience for retention campaigns, early-access promotions, and loyalty programs.
