@@ -26,3 +26,7 @@ To make the analysis realistic and align the data with real Czech retail operati
 3. **ER Diagram Setup:** Connected all tables in DBeaver and generated a relational schema.
 
 ![Database ER Diagram](images/ER_diagram.png)
+
+## 📊 Business Questions & SQL Analytical Results
+
+Below are the 8 analytical business questions, PostgreSQL queries, and results. Click each section to expand the query and view the outcome.
