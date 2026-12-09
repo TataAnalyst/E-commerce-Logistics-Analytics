@@ -35,6 +35,7 @@ Below are the 8 analytical business questions, PostgreSQL queries, and results. 
 **Business Question:** Find customers who have placed 3 or more orders.
 
 <details>
-<summary><b>👁️ View SQL Query & Result</b></summary>
+<summary><b>👁️ View SQL Query & Result</b></summary> 
+  
 #### Results Screenshot:
 ![Loyal Customers](images/screenshots of intermidie_analytics/query_7.png)
