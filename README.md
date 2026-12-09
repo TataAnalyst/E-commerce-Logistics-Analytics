@@ -10,3 +10,16 @@ A hands-on relational database data analytics project built in **PostgreSQL**, e
 * **Dataset Source:** [DatabaseSample.com — E-Commerce Logistics Analytics](https://databasesample.com/datasets/e-commerce-logistics-analytics)
 * **Data Nature:** Synthetic dataset designed to practice real-world e-commerce logistics and transactional analysis.
 * **My Contribution:** I took the baseline dataset, adapted and localized it to reflect the Czech retail market, and restructured the database schema to enable comprehensive multi-table analysis across 8 specific business questions.
+
+## 🛠️ Data Preparation & Enrichment (DDL)
+
+To make the analysis realistic and align the data with real Czech retail operations, I performed the following schema and data updates:
+
+1. **Czech Market Localization:**
+   * Distributed customers across major Czech regional hubs: *Praha, Brno, Ostrava, Plzeň, Liberec*.
+   * Localized logistics partners to real providers operating in Czechia: *Zásilkovna, PPL, Česká pošta, Osobní odběr (AlzaBox)*.
+   * Introduced typical Czech payment methods: *Dobírka* (Cash on Delivery), *Platba kartou online* (Online Card), *Bankovní převod* (Bank Transfer), and *Apple Pay / Google Pay*.
+
+2. **Resolving the Many-to-Many Relationship (`order_items`):**
+   * *Problem:* The raw dataset lacked a connection between orders and products, making it impossible to analyze which items were purchased in which order.
+   * *Solution:* Created a junction table `order_items` with primary/foreign key constraints (`FOREIGN KEY`) linking `orders` and `products`, populating it with unit prices and quantities.
