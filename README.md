@@ -41,4 +41,29 @@ Below are the 8 analytical business questions, PostgreSQL queries, and results. 
 ![Loyal Customers](images/results/query_7.png)
 
 > **💡 Analytical Insight:**  
-> **Loyal Customer Core:**Identified repeat customers with $\ge 3$ orders. This segment forms the core target audience for retention campaigns, early-access promotions, and loyalty programs.
+> **Identified repeat customers with $\ge 3$ orders. This segment forms the core target audience for retention campaigns, early-access promotions, and loyalty programs.
+
+### 2. Payment Method Popularity by City
+**Business Question:** Which payment methods are popular in specific cities?
+
+<details>
+<summary><b>👁️ View SQL Query & Result</b></summary> 
+  
+#### Results Screenshot:
+![Payment_Method](images/results/query_8.png)
+
+> **💡 Analytical Insight:**  
+> **Insight: Online card payments generate the highest revenue in Praha, while Dobírka (Cash on Delivery) remains highly used in cities like Plzeň and Liberec, showing regional checkout habits persist.
+
+
+### 3. Identifying Most Loyal Customers (VIP Segment)
+**Business Question:** Find customers who have placed 3 or more orders.
+
+<details>
+<summary><b>👁️ View SQL Query & Result</b></summary> 
+  
+#### Results Screenshot:
+![Loyal Customers](images/results/query_9.png)
+
+> **💡 Analytical Insight:**  
+> **
