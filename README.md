@@ -42,7 +42,8 @@ Below are the 8 analytical business questions, PostgreSQL queries, and results. 
 
 > **💡 Analytical Insight:**  
 > **Identified repeat customers with $\ge 3$ orders. This segment forms the core target audience for retention campaigns, early-access promotions, and loyalty programs.
-> 
+
+</details>
 
 ### 2. Payment Method Popularity by City
 **Business Question:** Which payment methods are popular in specific cities?
@@ -55,8 +56,8 @@ Below are the 8 analytical business questions, PostgreSQL queries, and results. 
 
 > **💡 Analytical Insight:**  
 > **Insight: Online card payments generate the highest revenue in Praha, while Dobírka (Cash on Delivery) remains highly used in cities like Plzeň and Liberec, showing regional checkout habits persist.
-> 
 
+</details>
 
 ### 3. Identifying Most Loyal Customers (VIP Segment)
 **Business Question:** Find customers who have placed 3 or more orders.
