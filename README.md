@@ -25,6 +25,4 @@ To make the analysis realistic and align the data with real Czech retail operati
    * *Solution:* Created a junction table `order_items` with primary/foreign key constraints (`FOREIGN KEY`) linking `orders` and `products`, populating it with unit prices and quantities.
 3. **ER Diagram Setup:** Connected all tables in DBeaver and generated a relational schema.
 
-<p align="center">
-  <img src="images/er_diagram.png" alt="Database ER Diagram" width="85%">
-</p>
+![Database ER Diagram](images/ER_diagram.png)
