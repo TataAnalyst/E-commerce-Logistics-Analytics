@@ -55,7 +55,9 @@ Below are the 8 analytical business questions, PostgreSQL queries, and results. 
 ![Payment_Method](images/results/query_8.png)
 
 > **💡 Analytical Insight:**  
-> **Insight: Online card payments generate the highest revenue in Praha, while Dobírka (Cash on Delivery) remains highly used in cities like Plzeň and Liberec, showing regional checkout habits persist.
+> **Insight: High-Ticket Dominance: Bankovní převod (Bank Transfer) disproportionately handles the largest transaction volumes and highest order values, especially in major cities. Customers prefer bank transfers for high-ticket purchases.
+High-Frequency, Lower-Value: Dobírka (COD) and Online Cards / Mobile Wallets handle significantly lower average order values (smaller baskets), despite being very frequent.
+Actionable Takeaway: Payment methods directly correlate with basket size, not just geography. Checkout should optimize bank transfer flows specifically for high-value orders (e.g., instant QR payments via QR platba), while prioritizing quick mobile payments and Dobírka for low-to-mid value items.
 
 </details>
 
