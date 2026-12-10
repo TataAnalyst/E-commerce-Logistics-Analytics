@@ -159,3 +159,5 @@ Aggregation & Filtering: GROUP BY, HAVING, COUNT, SUM, AVG.
 Conditional Logic & Subqueries: CASE WHEN, Common Table Expressions (WITH / CTE).
 Temporal Functions: Date casting (::date), time difference calculations.
 
+<details>
+<summary><b>👁️ View Tech Stack & Demonstrated Skills</b></summary> 
