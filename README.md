@@ -90,56 +90,57 @@ Actionable Takeaway: Payment methods directly correlate with basket size, not ju
 
 </details>
 
-### 1. Identifying Most Loyal Customers (VIP Segment)
-**Business Question:** Find customers who have placed 3 or more orders.
+### 5.Sales Volume and Revenue by Product Category
+**Business Question:** Which product categories have the highest sales volume?
 
 <details>
 <summary><b>👁️ View SQL Query & Result</b></summary> 
   
 #### Results Screenshot:
-![Loyal Customers](images/results/query_7.png)
+![Product Category](images/results/query_11.png)
 
 > **💡 Analytical Insight:**  
-> **Identified repeat customers with $\ge 3$ orders. This segment forms the core target audience for retention campaigns, early-access promotions, and loyalty programs.
+> **Insight: Electronics and Home Goods dominate revenue generation due to higher unit prices, while Apparel and Accessories drive steady, high-frequency transaction volume.
 
 </details>
 
-### 1. Identifying Most Loyal Customers (VIP Segment)
-**Business Question:** Find customers who have placed 3 or more orders.
+### 6. Impact of Coupons on Order Values
+**Business Question:** Analyzing the impact of coupons on orders: The total number of orders placed with and without coupons. --The total revenue generated in both categories. Most importantly, the average order value for purchases made 
+--with and without a coupon (do people spend more when they have a discount?)
 
 <details>
 <summary><b>👁️ View SQL Query & Result</b></summary> 
   
 #### Results Screenshot:
-![Loyal Customers](images/results/query_7.png)
+![Coupons](images/results/query_12.png)
 
 > **💡 Analytical Insight:**  
-> **Identified repeat customers with $\ge 3$ orders. This segment forms the core target audience for retention campaigns, early-access promotions, and loyalty programs.
+> **Insight: Compares Average Order Value (AOV) between coupon users and standard buyers, indicating whether discounting successfully expands basket sizes or merely reduces margin.
 
 </details>
 
-### 1. Identifying Most Loyal Customers (VIP Segment)
-**Business Question:** Find customers who have placed 3 or more orders.
+### 7. Courier Service Efficiency vs. Order Value
+**Business Question:** Registered customers who do not make any purchases have a "passive" status.
 
 <details>
 <summary><b>👁️ View SQL Query & Result</b></summary> 
   
 #### Results Screenshot:
-![Loyal Customers](images/results/query_7.png)
+![Courier Service ](images/results/query_13.png)
 
 > **💡 Analytical Insight:**  
-> **Identified repeat customers with $\ge 3$ orders. This segment forms the core target audience for retention campaigns, early-access promotions, and loyalty programs.
+> **Insight: PPL handles higher average order values (often larger electronics/appliances), whereas Zásilkovna processes a large volume of low-to-mid value parcels suited for pick-up points.
 
 </details>
 
-### 1. Identifying Most Loyal Customers (VIP Segment)
+### 8. Identifying Most Loyal Customers (VIP Segment)
 **Business Question:** Find customers who have placed 3 or more orders.
 
 <details>
 <summary><b>👁️ View SQL Query & Result</b></summary> 
   
 #### Results Screenshot:
-![Loyal Customers](images/results/query_7.png)
+![Loyal Customers](images/results/query_14.png)
 
 > **💡 Analytical Insight:**  
 > **Identified repeat customers with $\ge 3$ orders. This segment forms the core target audience for retention campaigns, early-access promotions, and loyalty programs.
