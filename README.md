@@ -147,3 +147,13 @@ Actionable Takeaway: Payment methods directly correlate with basket size, not ju
 > **💡 Analytical Insight:**  
 > **Insight: Pinpoints delayed fulfillments taking $> 2$ days on the warehouse floor. Useful for operations teams to identify bottleneck days or packing issues before carrier handoff.
 
+💻 Tech Stack & Demonstrated Skills
+RDBMS: PostgreSQL
+Tool: DBeaver Community
+SQL Techniques Applied:
+Schema Design (DDL): Primary/Foreign keys, junction tables (order_items), data enrichment.
+Relational Joins: Multi-table JOIN, LEFT JOIN for orphan detection.
+Aggregation & Filtering: GROUP BY, HAVING, COUNT, SUM, AVG.
+Conditional Logic & Subqueries: CASE WHEN, Common Table Expressions (WITH / CTE).
+Temporal Functions: Date casting (::date), time difference calculations.
+
