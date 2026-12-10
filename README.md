@@ -61,7 +61,7 @@ Actionable Takeaway: Payment methods directly correlate with basket size, not ju
 
 </details>
 
-### 3.Order Value Segmentation (Small, Medium, Large)
+### 3. Order Value Segmentation (Small, Medium, Large)
 **Business Question**: What category of orders do we have the most of: "Small" (up to 500 CZK), "Medium" (500–1500 CZK), or "Large" (over 1500 CZK)?
 
 <details>
@@ -90,7 +90,7 @@ Actionable Takeaway: Payment methods directly correlate with basket size, not ju
 
 </details>
 
-### 5.Sales Volume and Revenue by Product Category
+### 5. Sales Volume and Revenue by Product Category
 **Business Question:** Which product categories have the highest sales volume?
 
 <details>
@@ -120,29 +120,30 @@ Actionable Takeaway: Payment methods directly correlate with basket size, not ju
 </details>
 
 ### 7. Courier Service Efficiency vs. Order Value
-**Business Question:** Registered customers who do not make any purchases have a "passive" status.
+**Business Question:** Efficiency of delivery services as a function of order value. Check which courier services 
+--most frequently handle high-value orders versus low-value ones (for example, 
+--it might be the case that large appliances are shipped via PPL, while smaller items go through Zásilkovna).
 
 <details>
 <summary><b>👁️ View SQL Query & Result</b></summary> 
   
 #### Results Screenshot:
-![Courier Service ](images/results/query_13.png)
+![Delivery_service ](images/results/query_14.png)
 
 > **💡 Analytical Insight:**  
 > **Insight: PPL handles higher average order values (often larger electronics/appliances), whereas Zásilkovna processes a large volume of low-to-mid value parcels suited for pick-up points.
 
 </details>
 
-### 8. Identifying Most Loyal Customers (VIP Segment)
-**Business Question:** Find customers who have placed 3 or more orders.
+### 8. Warehouse Dispatch SLA (Orders Delayed > 2 Days)
+**Business Question:** Identifying orders with long dispatch times (Orders + Shipping) --Task: Identify orders that remained in the warehouse for more than 2 days before being handed over to the carrier.
 
 <details>
 <summary><b>👁️ View SQL Query & Result</b></summary> 
   
 #### Results Screenshot:
-![Loyal Customers](images/results/query_14.png)
+![Orders_Delayed](images/results/query_15.png)
 
 > **💡 Analytical Insight:**  
-> **Identified repeat customers with $\ge 3$ orders. This segment forms the core target audience for retention campaigns, early-access promotions, and loyalty programs.
-
+> **Insight: Pinpoints delayed fulfillments taking $> 2$ days on the warehouse floor. Useful for operations teams to identify bottleneck days or packing issues before carrier handoff.
 
