@@ -125,7 +125,7 @@ Actionable Takeaway: Payment methods directly correlate with basket size, not ju
 --it might be the case that large appliances are shipped via PPL, while smaller items go through Zásilkovna).
 
 <details>
-<summary><b>👁️ View SQL Query & Result</b></summary> 
+<summary><b>👁️ View SQL Query & Result</b></summary>  
   
 #### Results Screenshot:
 ![Delivery_service ](images/results/query_14.png)
