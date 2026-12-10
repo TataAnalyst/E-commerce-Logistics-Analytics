@@ -148,8 +148,10 @@ Actionable Takeaway: Payment methods directly correlate with basket size, not ju
 > **Insight: Pinpoints delayed fulfillments taking $> 2$ days on the warehouse floor. Useful for operations teams to identify bottleneck days or packing issues before carrier handoff.
 
 
+
 </details>
 <summary><b>👁️ View Tech Stack & Demonstrated Skills</b></summary> 
+
 
 💻 Tech Stack & Demonstrated Skills
 RDBMS: PostgreSQL
